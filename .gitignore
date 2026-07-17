@@ -6,3 +6,8 @@ env/
 # Archivos temporales de Python
 __pycache__/
 *.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
